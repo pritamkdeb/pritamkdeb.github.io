@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Pritam Deb: health economics, data science and clinical AI evaluation</title>
+<meta name="description" content="Pritam Deb builds health economic models, simulations and clinical AI tests. PhD in industrial and systems engineering, May 2027.">
+<meta name="theme-color" content="#0C1130">
+<link rel="canonical" href="https://pritamkdeb.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pritamkdeb.github.io/">
+<meta property="og:title" content="Pritam Deb">
+<meta property="og:description" content="I work out who to help first when you can’t help everyone. Health economic models, simulations and clinical AI tests.">
+<meta property="og:image" content="https://pritamkdeb.github.io/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Pritam Deb","url":"https://pritamkdeb.github.io/","image":"https://pritamkdeb.github.io/img/pritam-deb.jpg","jobTitle":"PhD candidate in industrial and systems engineering","affiliation":{"@type":"CollegeOrUniversity","name":"Kennesaw State University"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Bangladesh University of Engineering and Technology"},"knowsAbout":["Health economics","Cost-effectiveness analysis","Simulation modeling","Health data science","Clinical AI evaluation","Model calibration"],"sameAs":["https://www.linkedin.com/in/pritamdeb18/","https://github.com/Pritam-Deb-KSU"]}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F2858'/%3E%3Ccircle cx='16' cy='10' r='5' fill='%23FFC782'/%3E%3Cpath fill='%23FF9A74' d='M7 32c0-10 3-15 9-15s9 5 9 15z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Funnel+Sans:wght@300..800&display=swap">
+<style>
+:root{color-scheme:light dark;--pad:max(5vw,18px);--pad:max(5vw,18px,env(safe-area-inset-left),env(safe-area-inset-right)); /* the side margin, wider beside a phone's notch */
+  /* an evening sky from top to horizon, then the ground */
+  --sky0:#0C1130;--sky1:#1F2858;--sky2:#5B5285;--sky3:#CF9490;--land:#2E2C5C;--field:#12173B;--field0:#12173B00;--haze:#7F668F;--glow1:#2A2550;--glow2:#6B4768;
+  /* the crowd from cold to hot, and its white dots */
+  --h0:#4D60A4;--h1:#6F71B6;--h2:#A979AE;--h3:#E37F93;--h4:#FF9A74;--h5:#FFC782;--h6:#FFF2D3;--dot:#F7F5FF;--mark:#232858;
+  --text:#fff;--soft:#BDC2E2;--hot:#FFB290;--line:#ffffff2e;--strip:#0C1130DE;
+  --deck:#fff;--dink:#14183C;--dmute:#565A7E;--drule:#DCDDEA;--chip:#EFEFF7;--chip2:#E1E2F0;--pick:#232858;
+  --bg:#fff;--ink:#14183C;--mute:#565A7E;--rule:#DCDDEA;--accent:#34397A}
+/* the papers half follows the reader's light or dark setting. Older iPads and phones that can't do this keep the light colors. */
+@supports(color:light-dark(#fff,#000)){:root{--bg:light-dark(#fff,#0D1029);--ink:light-dark(#14183C,#EFF0FA);--mute:light-dark(#565A7E,#A9AECB);--rule:light-dark(#DCDDEA,#2B2F54);--accent:light-dark(#34397A,#C3C8EA)}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:var(--sky0);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--field);color:var(--ink);font:400 17px/1.5 "Funnel Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:"Funnel Display",system-ui,sans-serif;font-weight:600;line-height:1.04;letter-spacing:-.028em;text-wrap:balance}
+h1{font-size:clamp(42px,min(5.7vw,max(82px,5.1vw)),92px);line-height:.98}h2{font-size:clamp(36px,4.8vw,72px)}h3{font-size:clamp(27px,2.7vw,42px);line-height:1.08}
+p,ul{margin:0}p{text-wrap:pretty}ul{padding:0;list-style:none}a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+.wrap{padding-inline:var(--pad);max-width:calc(clamp(1300px,82vw,1640px) + 10vw);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid currentColor;border-radius:99px;background:none;color:var(--text);font:600 16px/1 "Funnel Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover,.btn.main{background:var(--text);border-color:var(--text);color:var(--field)}.btn.main:hover{background:var(--h6);border-color:var(--h6)}
+.go{display:flex;flex-wrap:wrap;gap:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+/* The evening world. The canvas sticks to the screen for its whole length; layers: 0 sky and a warm glow at the foot of the screen, 1 project text, 2 cover, 3 crowd, 4 chart labels, 5 everything else. */
+#world{position:relative;isolation:isolate;background:var(--field);color:var(--text)}
+/* each sticky layer runs in its own full-height track, so it stops exactly where the evening world ends */
+.track{position:absolute;inset:0;pointer-events:none}
+#gl{position:sticky;top:0;z-index:3;display:block;width:100%;height:100vh;height:100lvh}
+.flat #gl{display:none}
+#glow{position:sticky;top:0;z-index:0;height:100vh;height:100lvh;background:linear-gradient(var(--field) 52%,var(--glow1) 78%,var(--glow2) 118%)}
+#top::before,#contact::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(var(--sky0),var(--sky1) calc(var(--hz,46%)*.52),var(--sky2) calc(var(--hz,46%)*var(--rise,.87)),var(--sky3) var(--hz,46%),var(--land) calc(var(--hz,46%) + 110px),var(--field) calc(var(--hz,46%) + 320px))}
+#top{position:relative}
+.scene,.deck,.ages{position:relative;z-index:5}
+.scene{display:flex;flex-direction:column;min-height:max(610px,calc(100vh - 238px));min-height:max(610px,calc(100svh - 238px));pointer-events:none}.scene>*{pointer-events:auto}
+header{display:flex;gap:10px 28px;align-items:center;width:100%;padding-block:20px}
+header b{margin-right:auto;font:600 21px/1 "Funnel Display",system-ui,sans-serif;letter-spacing:-.02em}
+header nav{display:contents}header a{padding-block:10px;font-weight:500;text-decoration:none}header a:hover{text-decoration:underline}
+.open{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:24px clamp(32px,6vw,110px);width:100%;padding-top:18px;padding-top:clamp(10px,2.4svh,34px)}
+.who{display:grid;grid-template-columns:clamp(96px,8.6vw,132px) minmax(0,1fr);gap:16px 20px;align-content:start}.who img{display:block;width:100%;height:auto;border-radius:16px}
+.who p{font-size:17px;line-height:1.45}.who p+p{margin-top:10px}.who .go{grid-column:1/-1}
+.view{flex:1;min-height:250px}.flat .view{background:url(img/crowd.jpg) 50% 100%/100% 100%}
+.ages{display:flex;background:var(--strip);font-size:14px;font-weight:600}.ages li{flex:none;padding:8px 0 8px 10px;border-left:1.5px solid currentColor;white-space:nowrap}.ages li:first-child{border:0;padding-left:var(--pad)}.to{font-style:normal}
+.deck{background:var(--deck);color:var(--dink);padding-block:22px 20px}
+.deck .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:12px clamp(24px,3.4vw,56px)}
+.deck h2{font-size:clamp(20px,1.55vw,24px);line-height:1.2;letter-spacing:-.015em}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.rule{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;align-items:center;min-height:96px;padding:13px 16px 14px;border:0;border-radius:14px;background:var(--chip);color:inherit;font:600 16px/1.25 "Funnel Sans",system-ui,sans-serif;text-align:left;cursor:pointer;transition:background .25s,color .25s}
+.rule span{grid-column:1/-1;align-self:start}.rule b{min-width:1.9em;font:600 34px/1 "Funnel Display",system-ui,sans-serif;letter-spacing:-.03em}
+.rule i{height:9px;border-radius:9px;background:linear-gradient(90deg,var(--h2),var(--h3) 30%,var(--h4) 62%,var(--h5)) 0/var(--full,220px) no-repeat;width:0;transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.rule:hover{background:var(--chip2)}.rule[aria-pressed=true]{background:var(--pick);color:#fff}
+#why{grid-column:2;min-height:3em;font-weight:600}.deck .fine{grid-column:1/-1;max-width:none;padding-top:10px;border-top:1px solid var(--drule);font-size:14px;line-height:1.5;color:var(--dmute)}
+.fine i{display:inline-block;width:84px;height:9px;margin:0 5px;border-radius:9px;background:linear-gradient(90deg,var(--h0),var(--h1) 17%,var(--h2) 33%,var(--h3) 50%,var(--h4) 67%,var(--h5) 83%,var(--h6))}
+#tip{position:absolute;z-index:6;width:max-content;max-width:250px;padding:9px 13px;border-radius:12px;background:var(--dot);color:var(--mark);font-size:14px;line-height:1.35;pointer-events:none;transform:translate(-50%,-100%)}#tip b{display:block}#tip::after{content:"";position:absolute;left:calc(50% - 7px);top:calc(100% - 1px);border:7px solid transparent;border-top-color:var(--dot);border-bottom:0}
+@media(max-width:1180px){.open{grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:20px 34px}.who{grid-template-columns:84px minmax(0,1fr);gap:14px 16px}.who p{font-size:16px}h1{font-size:clamp(42px,5.3vw,92px)}}
+@media(max-width:899.98px){.deck .wrap{grid-template-columns:1fr}#why{grid-column:1}header{gap:10px 20px}header a{font-size:16px}}
+/* one column: phones and tablets held upright */
+@media(max-width:559.98px),(max-width:899.98px) and (max-aspect-ratio:11999/10000){
+  #top{--rise:.94}.scene{min-height:0}.open{grid-template-columns:1fr;padding-top:6px}.who{grid-template-columns:88px minmax(0,1fr)}.who p{font-size:16px}
+  .view{flex:none;height:400px;height:clamp(330px,52svh,480px)}.flat .view{background-image:url(img/crowd-phone.jpg)}#why{min-height:4.5em}
+  header a:last-child{display:none}header{padding-block:14px}
+}
+/* side by side on a small screen, such as a phone turned sideways: the text wraps around the portrait */
+@media(min-width:560px) and (max-width:899.98px) and (min-aspect-ratio:6/5){
+  .open{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:20px 28px}h1{font-size:clamp(32px,5.3vw,47px)}
+  .who{display:block}.who img{float:left;width:76px;margin:4px 14px 8px 0;border-radius:12px}.who .go{clear:both;gap:8px;padding-top:12px}.who .btn{min-height:44px;padding:0 clamp(12px,2.2vw,20px);font-size:15px}.rule{padding-inline:14px}
+}
+@media(max-width:559.98px),(max-width:699.98px) and (max-aspect-ratio:11999/10000){.rules{grid-template-columns:1fr}.rule{min-height:84px;gap:4px 14px}.rule b{font-size:30px}}
+@media(max-width:699.98px){.ages{font-size:13px}.ages li{padding-left:6px}}
+@media(max-width:430px){.to{font-size:0}.to::before{content:"–";font-size:13px}}
+@media(max-width:385px){.ages{font-size:12px}.ages li{padding-left:4px}.to::before{font-size:12px}header{gap:8px 14px}header b{font-size:20px}header a{font-size:15px}.btn{padding-inline:17px}.go{gap:8px}}
+@media(max-width:350px){.btn{padding-inline:14px}header{gap:8px 11px}header a{font-size:14.5px}}
+@media(max-width:330px){header{flex-wrap:wrap}header b{width:100%}.who{grid-template-columns:72px minmax(0,1fr)}.btn{padding-inline:12px;font-size:15px}}
+/* short screens: smaller type and padding, so a phone turned sideways still shows a whole chart */
+@media(min-width:560px) and (max-height:500px){
+  header{padding-block:8px}.open{padding-top:2px}.who p{font-size:15.5px;line-height:1.42}.who p+p{margin-top:7px}h2{font-size:clamp(30px,4.4vw,44px)}h3{font-size:clamp(23px,2.9vw,30px)}
+}
+</style>
+<div id="world">
+<div class="track"><div id="glow"></div></div>
+<div class="track"><canvas id="gl" aria-hidden="true"></canvas></div>
+
+<div id="top" role="region" aria-label="Introduction">
+  <div class="scene">
+    <header class="wrap" role="group" aria-label="Menu"><b>Pritam Deb</b><nav aria-label="Main"><a href="#work">Work</a><a href="#papers">Papers</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></header>
+    <div class="open wrap">
+      <h1>I work out who to help first when you can’t help everyone.</h1>
+      <div class="who"><img src="img/pritam-deb.jpg" width="480" height="600" alt="Portrait of Pritam Deb">
+        <div><p>I’m Pritam Deb, a PhD candidate in industrial and systems engineering, based in Atlanta. I build health economic models, simulations and clinical AI tests, then check whether they lead to better decisions.</p>
+        <p>I graduate in May 2027 and I’m looking for <span id="role">my next role</span>.</p></div>
+        <div class="go"><a class="btn main" href="mailto:pritamkumardeb266@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/pritamdeb18/">LinkedIn</a><a class="btn" href="https://github.com/Pritam-Deb-KSU">GitHub</a></div></div>
+    </div>
+    <div class="view" id="people" role="img" aria-label="A crowd of 1,200 people ordered by age and colored by their risk of a flu hospital stay"></div>
+  </div>
+  <ul class="ages"><li style="width:52.2%">Age 18 to 49</li><li style="width:23.7%">50<i class="to"> to </i>64</li><li style="width:13.8%">65<i class="to"> to </i>74</li><li>75+</li></ul>
+  <div class="deck"><div class="wrap">
+    <h2>Try one of my problems. It’s flu season and you can remind only 1 in 10 adults to get the shot. Who do you choose?</h2>
+    <div class="rules" role="group" aria-label="Who gets a reminder">
+      <button class="rule" id="r-random" data-r="random" aria-pressed="true"><span>Anyone, picked at random</span><b>1×</b><i></i></button>
+      <button class="rule" id="r-least" data-r="least" aria-pressed="false"><span>People least likely to get the shot</span><b>?</b><i></i></button>
+      <button class="rule" id="r-risk" data-r="risk" aria-pressed="false"><span>People at highest risk from flu</span><b>?</b><i></i></button>
+    </div>
+    <p id="why" aria-live="polite">Random is the baseline. Which rule do you think beats it?</p>
+    <p class="fine">Numbers are hospital stays prevented, as a multiple of picking at random. The 1,200 figures stand for 235 million US adults, and color is their risk of a flu hospital stay, from low <i></i> to high. Point at or tap anyone to see theirs. The 120 with a message get a reminder. Results come from a model I built on CDC’s 2025 BRFSS survey of 322,487 adults, not from a trial. 95% intervals: 0.35 to 0.82 for the least likely, 3.7 to 6.0 for the highest risk. <a href="https://github.com/Pritam-Deb-KSU/flu-outreach-targeting">Code and methods on GitHub</a></p>
+  </div></div>
+  <div id="tip" hidden></div>
+</div>
+
+<style>
+#fit{position:relative;z-index:5;padding-block:clamp(60px,7.4vw,112px) clamp(56px,8vw,110px)}
+.fits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(28px,4.4vw,72px);margin-top:clamp(20px,3vw,44px)}
+.fits section{display:grid;grid-template-rows:auto auto auto 1fr auto;gap:12px;align-content:start}
+.disc{height:clamp(170px,16.4vw,250px);margin-bottom:10px}.flat .disc{display:none}
+.fits li{padding-block:9px;border-top:1px solid var(--line);font-size:16px}.fits ul{margin:6px 0 8px}
+.pick{place-self:start}.flat .fits section{grid-template-rows:auto auto 1fr auto}.on .pick{background:var(--text);color:var(--field)}
+@media(max-width:899.98px){.fits{grid-template-columns:1fr;gap:48px}.fits section{grid-template-columns:116px minmax(0,1fr);grid-template-rows:none;column-gap:20px}.disc{grid-row:1/3;height:116px;margin:0}.fits h3{align-self:end}.fits ul,.pick{grid-column:1/-1}.flat .fits section{grid-template-columns:1fr;grid-template-rows:none}}
+</style>
+<main>
+<section id="fit"><div class="wrap">
+  <h2>What are you looking for?</h2>
+  <div class="fits">
+    <section data-l="health-economics"><div class="disc"></div><h3>Health economics</h3><p>Cost and outcome models, built in code and stress-tested before anyone acts on them.</p>
+      <ul><li>Markov, discrete-event and microsimulation models</li><li>Cost-effectiveness and break-even analysis</li><li>Probabilistic sensitivity analysis and acceptability curves</li></ul><button class="btn pick" id="p-econ">Show this work</button></section>
+    <section data-l="health-data"><div class="disc"></div><h3>Health data science</h3><p>National health data, analyzed with the survey design intact and checked against the agency’s own numbers.</p>
+      <ul><li>NHANES, BRFSS, NHIS, HCUP and Medicare Part D</li><li>Python, R and SQL</li><li>Risk prediction, tested on later years and on states the model never saw</li></ul><button class="btn pick" id="p-data">Show this work</button></section>
+    <section data-l="clinical-ai"><div class="disc"></div><h3>Clinical AI evaluation</h3><p>Tests of whether a model holds up at the cutoff, in every patient group, and when a mistake is serious.</p>
+      <ul><li>Calibration and multicalibration</li><li>Subgroup and fairness audits</li><li>Language model evaluation weighted by harm</li></ul><button class="btn pick" id="p-ai">Show this work</button></section>
+  </div>
+</div></section>
+
+<style>
+#work{--sh:max(290px,min(47vh,430px))}@supports(height:1svh){#work{--sh:max(290px,min(47svh,430px))}}
+@media(max-width:559.98px) and (max-height:440px){#work{--sh:0px}}
+@media(min-width:600px){#work{--sh:max(290px,min(50vh,580px))}@supports(height:1svh){#work{--sh:max(290px,min(50svh,580px))}}} /* an upright iPad has room for bigger charts */
+.top0{position:relative;z-index:5;display:grid;gap:14px;padding-top:clamp(20px,4vw,60px)}.top0 p{font-size:18px;color:var(--soft)}
+#all{border:0;background:none;padding:10px 0;color:inherit;font:600 17px/1 "Funnel Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+article{position:relative;z-index:1}article[hidden]{display:none}article>div{display:grid;gap:16px;align-content:start}
+article p{font-size:18px;line-height:1.5}article .by,.by{font-size:15.5px;line-height:1.5;color:var(--soft)}article a{font-weight:600;color:var(--text)}
+figure{margin:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px}figcaption{text-wrap:balance;align-self:start;font-size:16px;font-weight:600;line-height:1.35}
+.plot{position:relative;min-height:280px}.plot canvas{display:block;width:100%;height:100%}
+.plot span{position:absolute;font:500 15px/1.2 "Funnel Sans",system-ui,sans-serif;white-space:nowrap}.plot span.w{white-space:normal}.plot .c{transform:translateX(-50%);text-align:center}.plot .r{transform:translateX(-100%);text-align:right}.plot .u{translate:0 -100%}
+.plot b{font:600 clamp(20px,1.9vw,28px)/1 "Funnel Display",system-ui,sans-serif;letter-spacing:-.02em}.plot .v{width:0;border-left:1.5px dashed currentColor}.plot .band{background:#ffffff21;border-radius:10px}.plot.tight span{font-size:13px}.plot.tight b{font-size:18px}.plot .hot{color:var(--hot)}.plot .dim{color:var(--soft)}
+.flat article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px clamp(28px,5vw,80px);padding-block:clamp(32px,4vw,60px)}.flat .plot{height:360px}
+.d3 .stage figure{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}.d3 .stage figure.on{opacity:1;visibility:visible;transition:opacity .5s .75s,visibility 0s}
+@media(min-width:900px),(min-width:560px) and (min-aspect-ratio:6/5){
+  .d3 #work{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(40px,6vw,104px)}.d3 #work>*{grid-column:1}
+  .d3 .cover{display:none}.d3 #work>.stage{grid-column:2;grid-row:1/span 12;align-self:start;position:sticky;top:0;z-index:4;height:100vh;height:100svh;pointer-events:none}
+  .d3 .stage figure{padding:70px 0 44px;padding:clamp(56px,11svh,120px) 0 clamp(36px,7svh,80px);gap:20px;gap:clamp(16px,3svh,32px)}
+  .d3 article{display:grid;align-content:center;min-height:86vh;min-height:86svh;padding-block:28px}
+}
+@media(max-width:559.98px),(max-width:899.98px) and (max-aspect-ratio:11999/10000){
+  .d3 #work{max-width:none;padding-inline:0;padding-bottom:var(--sh)}.d3 .top0,.d3 article{padding-inline:var(--pad)}
+  .d3 .cover,.d3 .stage{position:sticky;top:0;height:var(--sh);margin-bottom:calc(var(--sh)*-1)}.d3 .cover{z-index:2;background:var(--field)}.d3 .cover::after{content:"";position:absolute;inset:100% 0 auto;height:30px;background:linear-gradient(var(--field),var(--field0))}.d3 .stage{z-index:4;pointer-events:none}
+  .d3 .stage figure{padding:14px var(--pad) 10px;gap:8px}.d3 .stage+article{margin-top:var(--sh)}.d3 article{padding-block:34px 60px;min-height:56vh;min-height:56svh}.d3 article:not([hidden])~article{padding-top:60px}
+  figcaption{font-size:15px}.plot{min-height:0}
+}
+@media(max-width:899.98px){.flat article{grid-template-columns:1fr}.flat .plot{height:300px}.d3 #work{column-gap:30px}}
+@media(min-width:560px) and (max-height:500px){.d3 .stage figure{padding:12px 0 10px;gap:8px}figcaption{font-size:14.5px;line-height:1.3}.plot{min-height:0}article p{font-size:16.5px;line-height:1.45}article .by{font-size:14.5px}article>div{gap:12px}}
+/* zoomed in a long way on a laptop: a floating chart would cover the text, so it steps aside */
+@media(max-width:559.98px) and (max-height:440px){#gl{visibility:hidden}.d3 .stage{display:none}.view{background:url(img/crowd-phone.jpg) 50% 100%/100% 100%}.d3 .cover,.d3 .disc{display:none}}
+</style>
+<section id="work" class="wrap">
+  <div class="top0"><h2>What I found</h2><p><span id="count">Showing all seven projects.</span> <button id="all" hidden>Show all seven</button></p></div>
+
+  <article data-k="clinical-ai" data-c="harm"><div>
+    <h3>Judge clinical AI by how bad its mistakes are</h3>
+    <p>A confidence score that tracks whether an answer is right says little about how bad a wrong one would be. I calibrated scores to severity instead. With the same share of answers accepted, severity-weighted harm in the worst-affected group fell 20 to 56% against the best alternative, in a simulation and on two benchmarks. On a third benchmark it made no difference, and the paper says so.</p>
+    <p class="by">IEEE BHI 2026. First author, with Dr.&nbsp;Lin Li and Dr.&nbsp;Hasan Symum. Python. A method for testing models offline, not a clinical safety device. <a href="https://openreview.net/forum?id=DOWu9uScNT">Read the paper on OpenReview</a></p></div>
+    <figure><figcaption>Harm in the worst-affected group, with the best alternative set at 100</figcaption><div class="plot" role="img" aria-label="Best alternative method: 100. Calibrated to severity: 44 to 80, so 20 to 56 percent of the harm is gone."></div></figure></article>
+
+  <article data-k="health-data health-economics" data-c="shots"><div>
+    <h3>Free shingles shots worked for one year</h3>
+    <p>In January 2023 Medicare Part D dropped a charge that averaged $46 a shot. Shots per enrollee jumped 41%, then fell in 2024 to below where they started. Each extra shot cost Part D about $280 to $500, depending on what you assume would have happened otherwise. The price of a shot is about $205. The rest is the $46 it now covers for people who would have come anyway.</p>
+    <p class="by">SQL and R. 800,000 rows of public Medicare data, 2018 to 2024. <a href="https://github.com/Pritam-Deb-KSU/zero-copay-shingles">Code and results on GitHub</a></p></div>
+    <figure><figcaption>Shots per 1,000 people with Medicare Part D. One dot is one shot: shingles in color, Tdap in white.</figcaption><div class="plot" role="img" aria-label="Shingles shots per 1,000: 66 in 2018, 126 in 2019, 106, 75, 78 in 2022, 110 in 2023, 73 in 2024. Tdap: 14, 16, 15, 14, 20, 29, 33. Both became free in January 2023."></div></figure></article>
+
+  <article data-k="health-economics" data-c="teeth"><div>
+    <h3>Sealing second molars at school prevents 510 cavities per 1,000 adolescents</h3>
+    <p>School sealant programs mostly serve elementary schools, so molars that come in around age 12 go unprotected. I built the simulation that follows those teeth to age 19. Sealing them once costs Medicaid about $37 per cavity prevented, after counting the fillings it avoids.</p>
+    <p class="by">Accepted at the Journal of Dental Research, with Dr.&nbsp;Christina Scherrer and Dr.&nbsp;Shillpa Naavaal. Supported by NIH award R21DE032149. Python. <a href="https://github.com/Pritam-Deb-KSU/adolescent-sealant-cea">Open-source model on GitHub</a></p></div>
+    <figure><figcaption>With no program, 1,000 adolescents have 1,131 decayed second molars by age 19. One dot is one tooth.</figcaption><div class="plot" role="img" aria-label="Of 1,131 second molars that decay by age 19 with no program, about 510 are saved by sealing once at 12, 359 more are saved by keeping the seal to 14, and 263 decay anyway."></div></figure></article>
+
+  <article data-k="health-economics health-data" data-c="steps"><div>
+    <h3>Treating by risk could prevent as many cavities as treating every child</h3>
+    <p>When a Medicaid budget can’t cover every young child, who should get what? I built a model that scores each child’s risk, sets two cutoffs from the error rates a program will accept, and simulates the cavities and costs that follow. In the simulation, treating by risk matched giving every child fluoride varnish, and it cost less. The match depends on how much a dentist referral helps, so the paper tests that too.</p>
+    <p class="by">Under review at Health Services and Outcomes Research Methodology. First author, with Dr.&nbsp;Lin Li and Dr.&nbsp;Christina Scherrer. NIH-supported. NHANES 2011 to 2016. Python.</p></div>
+    <figure><figcaption>How the rule works: two cutoffs, three levels of care (an illustration, not data)</figcaption><div class="plot" role="img" aria-label="Children spread out by risk. Low risk: routine care. Medium risk: fluoride varnish. High risk: varnish and a dentist referral."></div></figure></article>
+
+  <article data-k="clinical-ai" data-c="audit"><div>
+    <h3>Audit a risk model at the exact point where care changes</h3>
+    <p>A model can look well calibrated overall and still be wrong at the one cutoff that decides who gets referred. My dissertation builds an audit for that spot, group by group. Where there are too few patients to judge, it says so instead of passing the model.</p>
+    <p class="by">Dissertation. Paper under review at Medical Decision Making, with Dr.&nbsp;Lin Li and Dr.&nbsp;Christina Scherrer. Tested on national tooth decay and kidney disease data.</p></div>
+    <figure><figcaption>The problem it catches: predicted risk against what really happens (an illustration, not data)</figcaption><div class="plot" role="img" aria-label="A calibration curve that follows the ideal line everywhere except in a narrow band around the referral cutoff."></div></figure></article>
+
+  <article data-k="health-economics health-data" data-c="budget"><div>
+    <h3>What can prevention spend and still pay for itself?</h3>
+    <p>I combined national hospital and survey data to find the break-even budget. A program that cuts hospital stays by 10% can spend up to $46 a year per adult with diabetes, but less than $3 per adult with high blood pressure, counting only the hospital costs it avoids.</p>
+    <p class="by">Python. HCUP 2023, NHIS 2023 and 2025. <a href="https://github.com/Pritam-Deb-KSU/preventable-stays-breakeven">Code and results on GitHub</a></p></div>
+    <figure><figcaption>Most a program can spend per adult per year if it cuts hospital stays by 10%. One dot is 20 cents.</figcaption><div class="plot" role="img" aria-label="Diabetes $46.45, COPD $37.64, asthma $3.36, high blood pressure $2.92."></div></figure></article>
+
+  <article data-k="clinical-ai health-data" data-c="fair"><div>
+    <h3>Making a model fairer has a price, and I measured it</h3>
+    <p>Tooth decay models built on 5,710 children and teens made errors at different rates across racial and ethnic groups. A fairness constraint narrowed those gaps. The best model’s AUC fell from 78.5% to 65.5%, or only from 77.9% to 76.5% once survey weights were applied. Someone should choose that trade on purpose.</p>
+    <p class="by">AJPM Focus, 2026. First author, with Dr.&nbsp;Lin Li and Dr.&nbsp;Christina Scherrer. NHANES, XGBoost, SHAP. <a href="https://doi.org/10.1016/j.focus.2026.100506">Read the paper</a></p></div>
+    <figure><figcaption>AUC (%) above 50, a coin toss. One dot is a tenth of a point.</figcaption><div class="plot" role="img" aria-label="Unweighted AUC falls from 78.5 to 65.5 percent. Survey-weighted AUC falls from 77.9 to 76.5 percent."></div></figure></article>
+</section>
+<p class="by note wrap" style="position:relative;z-index:5">I built the flu, shingles and break-even projects with AI coding assistance. The code, tests and checks are public.</p>
+
+<style>
+#checks{position:relative;z-index:5;padding-block:clamp(90px,12vw,190px) clamp(64px,9vw,130px)}#checks h2{max-width:15em}
+.sq{display:grid;grid-template-columns:64fr 50fr 24fr;gap:28px clamp(24px,4vw,64px);margin-block:clamp(30px,4vw,56px) clamp(56px,7vw,110px)}
+.sq div>div{height:clamp(130px,15vw,220px)}.flat .sq div>div{height:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(20px,1fr));gap:5px}.sq i{border-radius:50%;background:var(--h5)}.sq i::before{content:"";display:block;padding-top:100%}
+.sq p{margin-top:16px;line-height:1.35}.sq b{display:block;font:600 clamp(40px,4.4vw,66px)/1 "Funnel Display",system-ui,sans-serif;letter-spacing:-.03em}
+.no{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(24px,4vw,64px);margin-top:22px}.no p{padding-top:14px;border-top:1px solid var(--line);font-size:18px}
+@media(max-width:699.98px){.sq{grid-template-columns:1fr 1fr}.sq>div:first-child{grid-column:1/-1}.sq div>div{height:130px}.d3 .sq>div:first-child>div{height:84px}.no{grid-template-columns:1fr}}
+</style>
+<section id="checks"><div class="wrap">
+  <h2>I check my code against published federal numbers. All 124 matched.</h2>
+  <div class="sq"><div><div data-n="64"></div><p><b>64</b>health survey estimates from NCHS</p></div><div><div data-n="50"></div><p><b>50</b>flu vaccination rates from CDC: 47 states, DC, Guam and Puerto Rico</p></div><div><div data-n="10"></div><p><b>10</b>vaccine figures from HHS and CDC</p></div></div>
+  <h3>I also say when something doesn’t work</h3>
+  <div class="no"><p>My flu prediction model added only 1% to a simple risk rule.</p><p>My clinical AI method made no difference on one benchmark of three.</p><p>In the Medicare study, a comparison of states failed its own check, so I set it aside.</p></div>
+</div></section>
+</main>
+</div>
+
+<style>
+.sheet{background:var(--bg)}.paper{padding-block:clamp(72px,9vw,150px)}.paper>section+section{margin-top:clamp(80px,10vw,160px)}.paper>section{scroll-margin-top:clamp(24px,4vw,60px)}.paper h2{color:var(--accent)}
+.talks{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:30px clamp(16px,2vw,28px);margin-top:clamp(28px,3.4vw,52px)}.talks img{display:block;width:100%;height:auto;border-radius:18px}.talks p{margin-top:14px;color:var(--mute)}.talks b{color:var(--ink)}
+.list{margin-top:clamp(28px,3.4vw,52px);border-top:2px solid var(--ink)}
+.list li{position:relative;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px clamp(24px,4vw,64px);padding-block:22px;border-bottom:1px solid var(--rule)}
+.list h3{font-size:clamp(20px,1.75vw,26px);line-height:1.2;letter-spacing:-.018em}.list p{color:var(--mute)}.list h3+p{margin-top:7px}.list .st{color:var(--accent);font-weight:600}
+.list h3 a{text-decoration:none}.list h3 a::after{content:"";position:absolute;inset:0}
+.list li:has(h3 a)::before{content:"";position:absolute;inset:-1px calc(clamp(12px,2vw,28px)*-1);z-index:-1;border-radius:14px;background:var(--pick);opacity:0;transition:opacity .2s}
+.list li:has(h3 a){z-index:0}.list li:has(h3 a):hover::before,.list li:has(h3 a:focus-visible)::before{opacity:1}.list li:has(h3 a):hover *,.list li:has(h3 a:focus-visible) *{color:#fff}
+.list h3 a u{text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent)}
+@media(max-width:699.98px){.talks,.list li{grid-template-columns:1fr}.list li{padding-block:18px}}
+</style>
+<div class="sheet" role="region" aria-label="Talks, papers and background"><div class="paper wrap">
+  <section id="talks"><h2>Talks</h2><div class="talks">
+    <div><img src="img/talk-informs-2025.jpg" width="1100" height="825" loading="lazy" alt="Pritam Deb standing beside a screen with his title slide at INFORMS 2025"><p><b>INFORMS Annual Meeting, Atlanta, October 2025.</b> Fairness-Aware Machine Learning for Dental Caries Prediction.</p></div>
+    <div><img src="img/talk-iise.jpg" width="1600" height="800" loading="lazy" alt="Pritam Deb looking up at a large screen while he presents his study of 5,710 children and teens"><p><b>IISE conference.</b> The same study, showing what it adds to earlier work.</p></div>
+  </div></section>
+  <section id="papers"><h2>Papers</h2><ul class="list">
+    <li><p>Journal of Dental Research<br>Accepted 2026</p><div><h3>Impact and Cost-Effectiveness of Adolescent School Sealant Programs</h3><p>With Dr.&nbsp;Christina Scherrer and Dr.&nbsp;Shillpa Naavaal. I built the model and ran the analyses.</p></div></li>
+    <li><p>IEEE BHI<br>2026</p><div><h3><a href="https://openreview.net/forum?id=DOWu9uScNT"><u>Severity-Weighted Harm Calibration for Clinical LLM Outputs</u></a></h3><p>IEEE conference on Biomedical and Health Informatics. First author, with Dr.&nbsp;Lin Li and Dr.&nbsp;Hasan Symum. Opens on OpenReview.</p></div></li>
+    <li><p>AJPM Focus<br>2026</p><div><h3><a href="https://doi.org/10.1016/j.focus.2026.100506"><u>Beyond Accuracy: Machine Learning Models for Predicting the Presence of Permanent Molar Caries in U.S. Children and Adolescents With Fairness Consideration</u></a></h3><p>First author, with Dr.&nbsp;Lin Li and Dr.&nbsp;Christina Scherrer.</p></div></li>
+    <li><p>AJPM Focus<br>2025</p><div><h3><a href="https://doi.org/10.1016/j.focus.2025.100345"><u>Oral Health Impact and Cost-Effectiveness of Resealing First Permanent Molars</u></a></h3><p>With Dr.&nbsp;Christina Scherrer, Jayden Ayash and Dr.&nbsp;Shillpa Naavaal. A discrete-event simulation: resealing at a child’s first dental visit costs $43 per cavity averted.</p></div></li>
+    <li><p>Health Services and Outcomes Research Methodology<br><span class="st">Under review</span></p><div><h3>Linking calibrated prediction models to resource-constrained allocation decisions: a two-threshold triage and microsimulation framework applied to early childhood caries</h3><p>First author, with Dr.&nbsp;Lin Li and Dr.&nbsp;Christina Scherrer.</p></div></li>
+    <li><p>Medical Decision Making<br><span class="st">Under review</span></p><div><h3>Decision-band calibration, an audit of risk scores at the cutoffs where care changes</h3><p>From my dissertation, with Dr.&nbsp;Lin Li and Dr.&nbsp;Christina Scherrer.</p></div></li>
+  </ul></section>
+  <section id="background"><h2>Background</h2><ul class="list">
+    <li><p>Kennesaw State University, Georgia<br>Expected May 2027</p><div><h3>PhD candidate, Interdisciplinary Engineering (Industrial and Systems Engineering)</h3><p>Graduate research assistant on NIH-funded studies of children’s oral health.</p></div></li>
+    <li><p>Bangladesh University of Engineering and Technology (BUET), Dhaka</p><div><h3>BSc, Industrial and Production Engineering</h3></div></li>
+    <li><p>INFORMS Data Mining Society<br>2026</p><div><h3><a href="https://lnkd.in/p/eyx83_K5"><u>Honorable mention, INFORMS 2026 Data Mining Society Data Challenge</u></a></h3><p>I led Team Night Owls, four people forecasting the severity of storm power outages, county by county. Opens the LinkedIn announcement that names our team.</p></div></li>
+    <li><p>KSU Symposium of Student Scholars<br>2024</p><div><h3><a href="https://campus.kennesaw.edu/offices-services/research/undergraduate-research/events/symposium/awards.php"><u>Top graduate presentation, spring 2024</u></a></h3><p>With Jayden Ayash, comparing dental sealant materials for cost-effectiveness. Two more of my projects were second runner-up among graduate students, in spring and fall 2024. Opens KSU’s list of winners.</p></div></li>
+    <li><p>Berger Paints Bangladesh<br>2022</p><div><h3>Internship trainee</h3><p>Studied the solvent-based and water-based paint plants and proposed line-balancing improvements.</p></div></li>
+    <li><p>Tools I use</p><div><h3>Python (pandas, NumPy, scikit-learn, XGBoost), R, SQL, Git, Excel and LaTeX</h3></div></li>
+  </ul></section>
+</div></div>
+
+<style>
+#contact{position:relative;isolation:isolate;overflow:hidden;background:var(--field);color:var(--text);padding-top:clamp(64px,8vw,130px);--hz:58%}
+#contact .wrap{position:relative;z-index:5;display:grid;gap:22px}#contact p{max-width:38em;font-size:19px;overflow-wrap:anywhere}@media(max-width:330px){#contact p{font-size:16.5px}}
+#last{position:relative;z-index:3;height:clamp(330px,52vh,560px);height:clamp(330px,52svh,560px);margin-top:10px}#last canvas{position:absolute;left:0;bottom:0;width:100%;height:calc(100% + 220px);pointer-events:none}.flat #last{background:url(img/crowd-end.jpg) 70% 100%/cover}
+#hi{position:absolute;z-index:6;padding:10px 18px 11px;border-radius:18px 18px 18px 4px;background:var(--dot);color:var(--mark);font:600 24px/1 "Funnel Display",system-ui,sans-serif;transform:translate(-4px,-100%)}
+</style>
+<footer id="contact"><div class="wrap">
+  <h2>One message left. Who gets it?</h2>
+  <p><span class="lit">I’m the one glowing. </span>Write to me about health economics, health data science or clinical AI evaluation: <a href="mailto:pritamkumardeb266@gmail.com">pritamkumardeb266@gmail.com</a></p>
+  <div class="go"><a class="btn main" href="mailto:pritamkumardeb266@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/pritamdeb18/">LinkedIn</a><a class="btn" href="https://github.com/Pritam-Deb-KSU">GitHub</a></div>
+</div><div id="last" role="img" aria-label="The same crowd in cool blue, with one person glowing and saying hi"></div></footer>
+
+<style>
+/* printed, or saved as a PDF: dark text on white, without the crowd, the charts or the gaps */
+@media print{
+  :root{color-scheme:light;--text:#14183C;--soft:#454A70;--line:#DCDDEA;--field:#fff;--bg:#fff;--ink:#14183C;--mute:#454A70;--rule:#DCDDEA;--accent:#34397A}
+  html,body,#world,#contact{background:#fff}#top::before,#contact::before,.track,.cover,.stage,figure,.view,.ages,.deck,.disc,#tip,#last,.pick,#count,#all,[data-n],header a,.who .go,#contact .main,#contact h2,.lit{display:none!important}
+  .wrap{padding-inline:0;max-width:none}#fit,#checks,.paper,#contact,.d3 #work,.top0,article,.d3 article:not([hidden])~article{padding:14px 0 0!important}.scene,.d3 article{min-height:0!important}.d3 .stage+article,.sq,.no,.fits,.list,.talks{margin-block:10px 0!important}.paper>section+section{margin-top:22px!important}
+  h1{font-size:28px}h2{font-size:22px}.list h3,h3{font-size:16.5px;line-height:1.2}p,.who p,article p,article .by,.fits li,.no p,#contact p{font-size:12.5px;line-height:1.45}.list li{padding-block:9px}.sq b{font-size:26px}.fits{gap:12px}.fits section{display:block}.fits li{padding-block:3px}.fits ul{margin:4px 0}
+  article,.list li,.fits section,.talks>div{break-inside:avoid}h2,h3{break-after:avoid;break-inside:avoid}.by{font-size:12.5px}.btn{display:block;min-height:0;padding:0;border:0}.btn::after{content:": " attr(href);font-weight:400}
+}
+</style>
+<script src="crowd.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
