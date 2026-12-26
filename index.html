@@ -163,7 +163,7 @@ header nav{display:contents}header a{padding-block:10px;font-weight:500;text-dec
 @media(min-width:600px){#work{--sh:max(290px,min(50vh,580px))}@supports(height:1svh){#work{--sh:max(290px,min(50svh,580px))}}} /* an upright iPad has room for bigger charts */
 .top0{position:relative;z-index:5;display:grid;gap:14px;padding-top:clamp(20px,4vw,60px)}.top0 p{font-size:18px;color:var(--soft)}
 #all{border:0;background:none;padding:10px 0;color:inherit;font:600 17px/1 "Funnel Sans",system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-article{position:relative;z-index:1}article[hidden]{display:none}article>div{display:grid;gap:16px;align-content:start}
+article{position:relative;z-index:1}[hidden]{display:none!important}article>div{display:grid;gap:16px;align-content:start}
 article p{font-size:18px;line-height:1.5}article .by,.by{font-size:15.5px;line-height:1.5;color:var(--soft)}article a{font-weight:600;color:var(--text)}
 figure{margin:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px}figcaption{text-wrap:balance;align-self:start;font-size:16px;font-weight:600;line-height:1.35}
 .plot{position:relative;min-height:280px}.plot canvas{display:block;width:100%;height:100%}
@@ -180,7 +180,7 @@ figure{margin:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px}figc
 @media(max-width:559.98px),(max-width:899.98px) and (max-aspect-ratio:11999/10000){
   .d3 #work{max-width:none;padding-inline:0;padding-bottom:var(--sh)}.d3 .top0,.d3 article{padding-inline:var(--pad)}
   .d3 .cover,.d3 .stage{position:sticky;top:0;height:var(--sh);margin-bottom:calc(var(--sh)*-1)}.d3 .cover{z-index:2;background:var(--field)}.d3 .cover::after{content:"";position:absolute;inset:100% 0 auto;height:30px;background:linear-gradient(var(--field),var(--field0))}.d3 .stage{z-index:4;pointer-events:none}
-  .d3 .stage figure{padding:14px var(--pad) 10px;gap:8px}.d3 .stage+article{margin-top:var(--sh)}.d3 article{padding-block:34px 60px;min-height:56vh;min-height:56svh}.d3 article:not([hidden])~article{padding-top:60px}
+  .d3 .stage figure{padding:14px var(--pad) 10px;gap:8px}.d3 article{margin-top:var(--sh);padding-block:34px 60px;min-height:56vh;min-height:56svh}.d3 article:not([hidden])~article{margin-top:0;padding-top:60px} /* the first project showing starts below the chart, whichever one the filter leaves first */
   figcaption{font-size:15px}.plot{min-height:0}
 }
 @media(max-width:899.98px){.flat article{grid-template-columns:1fr}.flat .plot{height:300px}.d3 #work{column-gap:30px}}
@@ -304,7 +304,7 @@ figure{margin:0;display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px}figc
 @media print{
   :root{color-scheme:light;--text:#14183C;--soft:#454A70;--line:#DCDDEA;--field:#fff;--bg:#fff;--ink:#14183C;--mute:#454A70;--rule:#DCDDEA;--accent:#34397A}
   html,body,#world,#contact{background:#fff}#top::before,#contact::before,.track,.cover,.stage,figure,.view,.ages,.deck,.disc,#tip,#last,.pick,#count,#all,[data-n],header a,.who .go,#contact .main,#contact h2,.lit{display:none!important}
-  .wrap{padding-inline:0;max-width:none}#fit,#checks,.paper,#contact,.d3 #work,.top0,article,.d3 article:not([hidden])~article{padding:14px 0 0!important}.scene,.d3 article{min-height:0!important}.d3 .stage+article,.sq,.no,.fits,.list,.talks{margin-block:10px 0!important}.paper>section+section{margin-top:22px!important}
+  .wrap{padding-inline:0;max-width:none}#fit,#checks,.paper,#contact,.d3 #work,.top0,article,.d3 article:not([hidden])~article{padding:14px 0 0!important}.scene,.d3 article{min-height:0!important}.d3 article,.d3 article:not([hidden])~article,.sq,.no,.fits,.list,.talks{margin-block:10px 0!important}.paper>section+section{margin-top:22px!important}
   h1{font-size:28px}h2{font-size:22px}.list h3,h3{font-size:16.5px;line-height:1.2}p,.who p,article p,article .by,.fits li,.no p,#contact p{font-size:12.5px;line-height:1.45}.list li{padding-block:9px}.sq b{font-size:26px}.fits{gap:12px}.fits section{display:block}.fits li{padding-block:3px}.fits ul{margin:4px 0}
   article,.list li,.fits section,.talks>div{break-inside:avoid}h2,h3{break-after:avoid;break-inside:avoid}.by{font-size:12.5px}.btn{display:block;min-height:0;padding:0;border:0}.btn::after{content:": " attr(href);font-weight:400}
 }
